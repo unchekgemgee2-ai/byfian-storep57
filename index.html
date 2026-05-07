@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BY FIAN STORE | Official Store 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #09021a; color: white; overflow-x: hidden; }
+        .glass { background: rgba(139, 92, 246, 0.05); backdrop-filter: blur(15px); border: 1px solid rgba(139, 92, 246, 0.2); }
+        .gradient-text { background: linear-gradient(90deg, #a855f7, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .btn-grad { background: linear-gradient(to right, #7c3aed 0%, #db2777 51%, #7c3aed 100%); transition: 0.5s; background-size: 200% auto; }
+        .btn-grad:hover { background-position: right center; box-shadow: 0 0 20px rgba(124, 58, 237, 0.5); }
+        .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 100; align-items: center; justify-content: center; backdrop-filter: blur(5px); }
+        .modal.active { display: flex; }
+        .disk-spin { animation: spin 3s linear infinite; }
+        @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-thumb { background: #7c3aed; border-radius: 10px; }
+        .scroll-custom::-webkit-scrollbar { width: 4px; }
+    </style>
+</head>
+<body class="pb-32">
+
+    <header class="py-16 text-center relative">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-purple-600/20 blur-[130px]"></div>
+        <div class="relative inline-block mb-4">
+            <span class="absolute -inset-1 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full blur opacity-75"></span>
+            <div class="relative bg-black px-6 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase border border-white/10">
+                🚀 Server Status: Online 24/7
+            </div>
+        </div>
+        <h1 class="text-6xl font-black gradient-text mb-2 italic">BY FIAN STORE</h1>
+        <p class="text-gray-400 text-sm tracking-[0.4em] uppercase">Premium Digital Solution</p>
+    </header>
+
+    <section class="max-w-6xl mx-auto px-4 mb-16">
+        <div class="glass p-8 rounded-[3rem] border-blue-500/20">
+            <h2 class="text-xl font-black mb-8 flex items-center text-blue-400 uppercase tracking-widest">
+                <i class="fas fa-list-ol mr-3"></i> Langkah Pembelian
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="flex flex-col items-center text-center group">
+                    <div class="w-14 h-14 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-4 text-blue-400 border border-blue-500/30 font-black text-xl group-hover:bg-blue-500 group-hover:text-white transition-all">1</div>
+                    <p class="font-bold mb-1">Pilih Produk</p>
+                    <p class="text-[10px] text-gray-400 leading-relaxed">Pilih Panel, Role, atau VPS yang Anda inginkan dari menu di bawah.</p>
+                </div>
+                <div class="flex flex-col items-center text-center group">
+                    <div class="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center mb-4 text-purple-400 border border-purple-500/30 font-black text-xl group-hover:bg-purple-500 group-hover:text-white transition-all">2</div>
+                    <p class="font-bold mb-1">Scan & Bayar</p>
+                    <p class="text-[10px] text-gray-400 leading-relaxed">Klik tombol beli, scan QRIS yang muncul, dan transfer sesuai harga.</p>
+                </div>
+                <div class="flex flex-col items-center text-center group">
+                    <div class="w-14 h-14 bg-pink-500/10 rounded-2xl flex items-center justify-center mb-4 text-pink-400 border border-pink-500/30 font-black text-xl group-hover:bg-pink-500 group-hover:text-white transition-all">3</div>
+                    <p class="font-bold mb-1">Isi Data</p>
+                    <p class="text-[10px] text-gray-400 leading-relaxed">Masukkan nomor WhatsApp/Dana aktif Anda pada form yang disediakan.</p>
+                </div>
+                <div class="flex flex-col items-center text-center group">
+                    <div class="w-14 h-14 bg-green-500/10 rounded-2xl flex items-center justify-center mb-4 text-green-400 border border-green-500/30 font-black text-xl group-hover:bg-green-500 group-hover:text-white transition-all">4</div>
+                    <p class="font-bold mb-1">Konfirmasi Admin</p>
+                    <p class="text-[10px] text-gray-400 leading-relaxed">Klik 'Kirim Bukti' untuk mengirim struk ke WhatsApp Owner.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        
+        <div class="glass p-8 rounded-[3rem] border-purple-500/20">
+            <h2 class="text-xl font-black mb-6 flex items-center text-purple-400 uppercase tracking-wider"><i class="fas fa-microchip mr-3"></i> Menu Panel</h2>
+            <div class="grid grid-cols-2 gap-4 h-[500px] overflow-y-auto pr-2 scroll-custom">
+                <script>
+                    for(let i=1; i<=10; i++) {
+                        document.write(`
+                            <button onclick="openOrder('Panel ${i} GB', '${i}K')" class="bg-white/5 p-5 rounded-3xl border border-white/5 hover:bg-purple-500/20 hover:border-purple-500/30 transition text-left group">
+                                <p class="text-[10px] text-purple-400 font-bold uppercase tracking-tighter">RAM Limit</p>
+                                <p class="font-black text-2xl group-hover:text-pink-400 transition">${i} GB</p>
+                                <p class="text-gray-400 text-xs font-bold mt-1">${i}.000 IDR</p>
+                            </button>
+                        `);
+                    }
+                </script>
+            </div>
+        </div>
+
+        <div class="glass p-8 rounded-[3rem] border-pink-500/20">
+            <h2 class="text-xl font-black mb-6 flex items-center text-pink-500 uppercase tracking-wider"><i class="fas fa-crown mr-3"></i> Special Menu</h2>
+            <div class="space-y-3 h-[500px] overflow-y-auto pr-2 scroll-custom">
+                <script>
+                    const roles = [
+                        {n: "MANAGER SVIP", p: "15k"}, {n: "MANAGER VIP", p: "13.4k"},
+                        {n: "KEPEMILIKAN", p: "12.3k"}, {n: "VIP MEMBER", p: "11k"},
+                        {n: "ASISTEN", p: "10.1k"}, {n: "DEVELOPER", p: "9.2k"},
+                        {n: "CEO", p: "8.1K"}, {n: "TANGAN KANAN", p: "7.1K"},
+                        {n: "OWNER", p: "6.4K"}, {n: "ADMIN PANEL", p: "4K"},
+                        {n: "PARTNER", p: "3.1K"}, {n: "RESELLER", p: "2.1k"},
+                        {n: "PREMIUM", p: "1.1k"}
+                    ];
+                    roles.forEach(r => {
+                        document.write(`
+                            <div onclick="openOrder('${r.n}', '${r.p}')" class="flex justify-between items-center p-5 bg-white/5 rounded-2xl cursor-pointer hover:bg-pink-500/20 border border-transparent hover:border-pink-500/30 transition group">
+                                <span class="text-sm font-black uppercase tracking-wide group-hover:translate-x-1 transition">${r.n}</span>
+                                <span class="font-black text-pink-500">${r.p}</span>
+                            </div>
+                        `);
+                    });
+                </script>
+            </div>
+        </div>
+
+        <div class="glass p-8 rounded-[3rem] border-purple-500/20">
+            <h2 class="text-xl font-black mb-6 text-purple-400 flex items-center uppercase tracking-wider"><i class="fas fa-server mr-3"></i> VPS Digital Ocean</h2>
+            <div class="space-y-4">
+                <div onclick="openOrder('VPS R2 C2', '10k')" class="p-6 bg-gradient-to-br from-purple-900/10 to-pink-900/10 rounded-[2.5rem] border border-white/5 cursor-pointer hover:scale-[1.03] transition relative overflow-hidden group">
+                    <div class="absolute -right-4 -top-4 w-16 h-16 bg-purple-500/20 rounded-full blur-xl group-hover:bg-purple-500/40 transition"></div>
+                    <p class="font-bold text-gray-400 text-[10px] tracking-widest uppercase">Spec R2 C2</p>
+                    <p class="text-4xl font-black my-2">10K</p>
+                    <span class="bg-purple-500/20 px-3 py-1 rounded-full text-[9px] font-bold text-purple-400 border border-purple-500/30">GARANSI 3 HARI</span>
+                </div>
+                <div onclick="openOrder('VPS R4 C4', '14k')" class="p-6 bg-white/5 rounded-[2.5rem] border border-white/5 cursor-pointer hover:scale-[1.03] transition group">
+                    <p class="font-bold text-gray-400 text-[10px] tracking-widest uppercase">Spec R4 C4</p>
+                    <p class="text-4xl font-black my-2">14K</p>
+                    <span class="bg-blue-500/20 px-3 py-1 rounded-full text-[9px] font-bold text-blue-400 border border-blue-500/30">GARANSI 7 HARI</span>
+                </div>
+                <div onclick="openOrder('VPS R8 C4', '25k')" class="p-6 bg-white/5 rounded-[2.5rem] border border-white/5 cursor-pointer hover:scale-[1.03] transition group">
+                    <p class="font-bold text-gray-400 text-[10px] tracking-widest uppercase">Spec R8 C4</p>
+                    <p class="text-4xl font-black my-2">25K</p>
+                    <span class="bg-pink-500/20 px-3 py-1 rounded-full text-[9px] font-bold text-pink-400 border border-pink-500/30">GARANSI 12 HARI</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="orderModal" class="modal px-4">
+        <div class="glass p-8 rounded-[3.5rem] max-w-md w-full relative border-purple-500/50 shadow-[0_0_60px_rgba(168,85,247,0.3)]">
+            <button onclick="closeModal()" class="absolute top-8 right-8 text-gray-400 hover:text-white transition"><i class="fas fa-times text-xl"></i></button>
+            <h2 class="text-3xl font-black mb-1 italic">CHECKOUT</h2>
+            <p class="text-purple-400 text-[10px] mb-6 font-bold uppercase tracking-[0.2em]">Scan QRIS & Transfer Sesuai Harga</p>
+            
+            <div class="mb-6 bg-white rounded-[2.5rem] p-4 flex justify-center border-4 border-purple-500/20">
+                <img src="https://i.ibb.co.com/3wC1Zpm/qris.jpg" alt="QRIS BYFIAN" class="w-full h-auto max-h-64 object-contain rounded-xl">
+            </div>
+
+            <div class="space-y-4 text-left">
+                <div>
+                    <label class="text-[10px] text-purple-400 font-bold ml-2 uppercase tracking-widest">No. WhatsApp/Dana Aktif</label>
+                    <input type="number" id="noDana" placeholder="Contoh: 62895..." class="w-full bg-white/5 border border-white/10 p-5 rounded-[1.5rem] focus:outline-none focus:border-purple-500 text-white font-black tracking-widest">
+                </div>
+                <button onclick="prosesWA()" class="w-full btn-grad p-5 rounded-[1.5rem] font-black text-lg uppercase tracking-widest text-white">Kirim Bukti Bayar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="fixed bottom-6 right-6 z-[99] glass p-5 rounded-[2.5rem] border-purple-500/30 w-72 shadow-2xl">
+        <div class="flex items-center space-x-4 mb-5">
+            <div id="music-disk" class="w-12 h-12 bg-gradient-to-tr from-purple-600 to-pink-600 rounded-full flex items-center justify-center text-white shadow-lg">
+                <i class="fas fa-compact-disc text-2xl"></i>
+            </div>
+            <div class="flex flex-col overflow-hidden">
+                <span class="text-[9px] text-purple-400 font-black uppercase tracking-widest">Now Playing</span>
+                <marquee id="song-title" class="text-xs text-white font-black italic">Silakan Pilih Lagu!</marquee>
+            </div>
+        </div>
+
+        <div class="space-y-2 mb-5">
+            <button onclick="changeTrack('https://p.scdn.co/mp3-preview/766d03d8d67c9431477740e2197be5f5194d2f09', 'Tarot - Bad Bunny')" class="w-full text-left text-[10px] p-3 bg-white/5 hover:bg-purple-500/20 rounded-2xl transition border border-white/5 flex items-center font-bold">
+                <i class="fas fa-play-circle mr-3 text-purple-400"></i> Tarot - Bad Bunny
+            </button>
+            <button onclick="changeTrack('https://p.scdn.co/mp3-preview/3807208945653c8990666014588523b1f516a57d', 'Cincin - Hindia')" class="w-full text-left text-[10px] p-3 bg-white/5 hover:bg-pink-500/20 rounded-2xl transition border border-white/5 flex items-center font-bold">
+                <i class="fas fa-play-circle mr-3 text-pink-400"></i> Cincin - Hindia
+            </button>
+            <button onclick="changeTrack('https://p.scdn.co/mp3-preview/6859533b664d47155ec53775f0f35a092895697d', 'Beauty And A Beat - Justin Bieber')" class="w-full text-left text-[10px] p-3 bg-white/5 hover:bg-blue-500/20 rounded-2xl transition border border-white/5 flex items-center font-bold">
+                <i class="fas fa-play-circle mr-3 text-blue-400"></i> Beauty And A Beat
+            </button>
+        </div>
+
+        <div class="flex justify-center border-t border-white/10 pt-4">
+            <button onclick="toggleMusic()" class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-purple-500 transition text-white">
+                <i class="fas fa-play" id="icon-play"></i>
+            </button>
+        </div>
+        <audio id="main-audio" loop></audio>
+    </div>
+
+    <script>
+        let sProd = "", sPrice = "";
+        const waNum = "62895393598810";
+        const audio = document.getElementById('main-audio');
+        const iconPlay = document.getElementById('icon-play');
+        const disk = document.getElementById('music-disk');
+        const songTitle = document.getElementById('song-title');
+        let isPlaying = false;
+
+        function openOrder(n, p) {
+            sProd = n; sPrice = p;
+            document.getElementById('orderModal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('orderModal').classList.remove('active');
+        }
+
+        function prosesWA() {
+            const no = document.getElementById('noDana').value;
+            if(!no) return alert("Mohon masukkan nomor Dana/WhatsApp Anda!");
+            const txt = `*NOTIFIKASI ORDER BARU*\n--------------------------------\n*STORE:* BY FIAN STORE\n*PRODUK:* ${sProd}\n*HARGA:* ${sPrice}\n*NO PEMBELI:* ${no}\n*STATUS:* SUDAH TRANSFER QRIS\n--------------------------------\n_Mohon segera diproses admin!_`;
+            window.open(`https://wa.me/${waNum}?text=${encodeURIComponent(txt)}`, '_blank');
+        }
+
+        function changeTrack(url, title) {
+            audio.src = url;
+            songTitle.innerText = title;
+            audio.play();
+            isPlaying = true;
+            iconPlay.classList.replace('fa-play', 'fa-pause');
+            disk.classList.add('disk-spin');
+        }
+
+        function toggleMusic() {
+            if(!audio.src) return alert("Silakan pilih lagunya dulu bosku!");
+            if(isPlaying) {
+                audio.pause();
+                iconPlay.classList.replace('fa-pause', 'fa-play');
+                disk.classList.remove('disk-spin');
+            } else {
+                audio.play();
+                iconPlay.classList.replace('fa-play', 'fa-pause');
+                disk.classList.add('disk-spin');
+            }
+            isPlaying = !isPlaying;
+        }
+    </script>
+</body>
+                      </html>
+  
